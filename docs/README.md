@@ -1,6 +1,6 @@
 # Documentation Index
 
-This directory contains seven documents. Everything else is generated output and is stored in
+This directory contains six documents. Everything else is generated output and is stored in
 `archive/`; it is retained for traceability but is not required reading.
 
 ## Documents
@@ -13,7 +13,6 @@ This directory contains seven documents. Everything else is generated output and
 | [`NEXT_STEPS.md`](NEXT_STEPS.md) | The execution order derived from the review: substrate, attacker calibration, two-sided measurement, defender synthesis, container case, release. Includes acceptance and kill criteria. |
 | [`RESEARCH_PLAN.md`](RESEARCH_PLAN.md) | Formal definitions, metrics (`SMR`, `VHR`, `FPFR`), the three-stage roadmap, and target venues. |
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | The codebase guide: what each script does and how the pipeline runs. |
-| [`AAVS_Literature_Review_Main.docx`](AAVS_Literature_Review_Main.docx) | The submission-ready literature review, including the field-status section and the comparison tables. A plain-text mirror is in `AAVS_Literature_Review_Main.txt`. |
 
 ## Paper 1 workspace
 
