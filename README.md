@@ -50,7 +50,6 @@ Agent_to_Agent/
 │   ├── NEXT_STEPS.md               # Execution order and acceptance criteria
 │   ├── RESEARCH_PLAN.md            # Definitions, metrics, and staged roadmap
 │   ├── ARCHITECTURE.md             # Codebase guide
-│   ├── AAVS_Literature_Review_Main.docx
 │   └── archive/                    # Generated literature dumps (not required reading)
 ├── paper_notes/
 │   └── experiment_log.md           # Research notebook and empirical notes
@@ -64,7 +63,6 @@ Agent_to_Agent/
 │   ├── llm_client.py               # Groq, OpenAI, and Ollama client
 │   ├── run_local_audit.py          # End-to-end local demonstration
 │   ├── download_subset.py          # Benchmark task extractor
-│   ├── build_google_doc.py         # Review generator (docx and txt)
 │   └── archive/                    # Corpus harvesting and report generation scripts
 ├── tests/                          # Offline unit tests for the core pipeline
 ├── requirements.txt
@@ -149,8 +147,6 @@ The index is [`docs/README.md`](docs/README.md). The primary documents are:
   criteria.
 - [`docs/RESEARCH_PLAN.md`](docs/RESEARCH_PLAN.md): formal definitions and staged plan.
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): codebase guide.
-- [`docs/AAVS_Literature_Review_Main.docx`](docs/AAVS_Literature_Review_Main.docx): the
-  submission-ready review, including the comparison tables.
 
 Generated literature dumps are kept locally in `docs/archive/` (gitignored); they are retained for
 traceability and are not required reading. The 1,500-paper corpus in `papers/` is likewise local
