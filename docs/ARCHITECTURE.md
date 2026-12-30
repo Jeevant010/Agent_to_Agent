@@ -123,9 +123,6 @@ pipeline and are retained only for reproducibility.
 - [`scripts/archive/build_compendium.py`](../scripts/archive/build_compendium.py)  
   Builds the complete literature compendium (all 1,500 research cards), the one-page dossier, and
   the self-contained HTML explorer.
-- [`scripts/build_google_doc.py`](../scripts/build_google_doc.py)  
-  Builds the current review, including the field-status section and the comparison tables, as
-  both `.docx` and `.txt`.
 
 ---
 
@@ -146,10 +143,6 @@ The main documents are indexed in [`docs/README.md`](../docs/README.md).
   Has anyone already built this? Closest prior work, what failed, and what is actually new.
 - [`docs/PAPER_COMPARISON.md`](../docs/PAPER_COMPARISON.md)  
   37-paper comparison table: authors, year, tools, about, domain, pros, cons, future work.
-- [`docs/AAVS_Literature_Review_Main.docx`](../docs/AAVS_Literature_Review_Main.docx)  
-  Submission-ready review with the comparison table and field-status section.
-- [`docs/AAVS_Literature_Review_Main.txt`](../docs/AAVS_Literature_Review_Main.txt)  
-  Plain-text version for pasting directly into Google Docs.
 - [`docs/RESEARCH_PLAN.md`](../docs/RESEARCH_PLAN.md)  
   The formal academic research plan targeting conferences like ACL, EMNLP, and ICLR.
 - [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md)  
