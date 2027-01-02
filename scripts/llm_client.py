@@ -153,7 +153,7 @@ class LLMClient:
             "model": self.model,
             "prompt": prompt,
             "stream": False,
-            "options": {"temperature": 0.1}
+            "options": {"temperature": 0.1, "num_predict": 800}
         }).encode("utf-8")
 
         req = urllib.request.Request(
