@@ -23,7 +23,7 @@ Required artifacts:
 2. A local checkout or container image per instance, at the recorded base commit.
 3. A baseline run of the original suite on the gold patch, stored as a pass/fail record.
 
-Current repository state: `data/curated_tasks.json` contains three task records and
+Current repository state: `data/curated_tasks.json` contains two task records and
 `scripts/download_subset.py` can extend the list. There is no loader that applies a task's gold
 patch and test patch to a working tree. That loader is the first engineering task.
 
