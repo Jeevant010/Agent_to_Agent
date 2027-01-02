@@ -7,7 +7,7 @@ This document tracks planned architectural enhancements, scalability optimizatio
 ## 1. Parallel Mutant Evaluation & Process Pooling
 
 ### Current State
-[`scripts/run_local_audit.py`](file:///c:/Users/aadit/Desktop/Agent_to_Agent/scripts/run_local_audit.py) generates 8 mutants and tests them sequentially in isolated temporary subprocesses. On a local laptop, evaluating 8 lightweight mutants on a single isolated function takes 1 to 2 seconds total.
+[`scripts/run_local_audit.py`](../scripts/run_local_audit.py) generates 8 mutants and tests them sequentially in isolated temporary subprocesses. On a local laptop, evaluating 8 lightweight mutants on a single isolated function takes 1 to 2 seconds total.
 
 ### Scalability Bottleneck
 When scaling from single functions to full-scale benchmarks (such as 100+ tasks from `SWE-bench Verified` or `DeepSWE`), running tests sequentially becomes a major bottleneck:
